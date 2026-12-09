@@ -118,11 +118,14 @@ export default function Home() {
         className='bg-[#102100] p-3 lg:py-16 lg:px-24 max-lg:pt-[200px]'
       >
         <img src='/footer.png' />
-        <section className='mt-10 flex justify-between items-center text-white'>
-          <div id='links' className='font-medium flex items-center gap-x-4'>
-            <a>Linkedin</a>
-            <a>Instagram</a>
-            <a>X</a>
+        <section className='mt-10 flex flex-wrap justify-between items-center gap-x-6 gap-y-4 text-white'>
+          <div id='links' className='font-medium flex items-center'>
+            <a
+              href='https://tech.kommunne.com'
+              className='underline-offset-4 hover:underline'
+            >
+              Kommunne Tech
+            </a>
           </div>
           <span id='copyright' className='text-lg font-medium'>
             © 2025 Kommunne
